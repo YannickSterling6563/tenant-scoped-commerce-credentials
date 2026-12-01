@@ -1,0 +1,12 @@
+{
+  "name": "tenant-scoped-commerce-credentials",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/tenant_checkout.ts",
+    "test": "node --experimental-strip-types --test src/tenant_checkout.test.ts"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  }
+}
